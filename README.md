@@ -12,8 +12,7 @@
 - Computer Engineering Student  
 - Passionate about Artificial Intelligence, Financial Analytics, and Geo-Spatial Systems.  
 - Strong foundation in Data Structures, Algorithms, and System Design.  
-- Focused on building scalable, production-ready software systems.  
-- Preparing for CAT and GATE CSE 2026. 
+- Focused on building scalable, production-ready software systems.   
 
 I focus on writing clean, scalable, and logically strong code.
 
